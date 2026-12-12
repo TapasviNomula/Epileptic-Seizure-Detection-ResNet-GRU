@@ -55,6 +55,28 @@ How to Run
 2. Install the required Python libraries.
 3. Download the CHB-MIT dataset separately.
 4. Update the dataset path in the notebook.
-5. Open the notebook in Jupyter or Google Colab.
-6. Run the cells in sequence.
+
+Research Paper & Conference Presentation
+
+Paper Title: An EEG-Based Framework for Detecting Epileptic Seizures Using ResNet-GRU with Squeeze and Excitation Attention
+
+Presented By: Nomula Tapasvi
+
+Conference: 4th International Conference on Inventive Computing and Informatics (ICICI 2026)
+
+Conference Dates: 10–12 June 2026
+
+Venue: S.E.A. College of Engineering and Technology, Bengaluru, Karnataka, India
+
+Achievement: Presented research paper at an international conference (ICICI 2026).
+
+Certificate: Conference Presentation Certificate included in this repository.
+
+My Role
+
+Role: Team Lead – Final Year Major Project
+
+Contributed to project coordination, implementation, research documentation, and conference paper presentation.
+6. Open the notebook in Jupyter or Google Colab.
+7. Run the cells in sequence.
 
